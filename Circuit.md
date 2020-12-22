@@ -1,1 +1,1 @@
-![GPIO / Broche](https://github.com/slucky31/GarageParkingAssistant/blob/main/wiki/Wemos-D1-Mini.png)Circuit
+![GPIO / Broche](https://github.com/slucky31/GarageParkingAssistant/blob/main/wiki/Wemos-D1-Mini.png)
